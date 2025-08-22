@@ -1,0 +1,53 @@
+{
+    "name": "expressjs",
+    "type": "module",
+    "version": "1.0.0",
+    "description": "Minimalistic web server",
+    "scripts": {
+        "start": "tsx --watch --env-file .env server.ts",
+        "dev": "tsx --watch --env-file .env server.ts",
+        "dev:save": "taskkill /f /im node.exe",
+        "type-check": "tsc --noEmit",
+        "lint": "eslint .",
+        "lint:fix": "eslint --fix .",
+        "format": "prettier --write .",
+        "format:check": "prettier --check .",
+        "test": "vitest"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Doyen04/expressjs.git"
+    },
+    "keywords": [
+        "node",
+        "backend",
+        "express",
+        "api"
+    ],
+    "author": "Oluwasola Ademola",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://github.com/Doyen04/expressjs/issues"
+    },
+    "homepage": "https://github.com/Doyen04/expressjs#readme",
+    "dependencies": {
+        "ejs": "^3.1.10",
+        "express": "^5.1.0",
+        "socket.io": "^4.8.1"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.33.0",
+        "@types/express": "^5.0.3",
+        "@types/node": "^24.3.0",
+        "eslint": "^9.33.0",
+        "eslint-config-prettier": "^10.1.8",
+        "eslint-plugin-import": "^2.32.0",
+        "eslint-plugin-prettier": "^5.5.4",
+        "globals": "^16.3.0",
+        "jiti": "^2.5.1",
+        "prettier": "^3.6.2",
+        "tsx": "^4.20.4",
+        "typescript": "^5.9.2",
+        "typescript-eslint": "^8.40.0"
+    }
+}
